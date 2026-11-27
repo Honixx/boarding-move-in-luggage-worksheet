@@ -1,0 +1,19 @@
+{
+  "$schema": "https://docs.page/schema.json",
+  "name": "Boarding move-in luggage worksheet",
+  "description": "Instructions and a reusable CSV for sorting boarding-school move-in items before arrival.",
+  "sidebar": [
+    {
+      "group": "Worksheet",
+      "pages": [
+        { "title": "Sort move-in luggage", "href": "/" }
+      ]
+    }
+  ],
+  "variables": {
+    "guides": {
+      "packing": "https://concordprep.org/blog/boarding-school-packing-list.html"
+    }
+  },
+  "mcp": { "enabled": false }
+}
